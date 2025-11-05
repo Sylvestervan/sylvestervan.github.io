@@ -43,4 +43,4 @@ NeurIPS - Ariel Data Challenge 2025（University College London, UCL），NeurIP
 
 NVIDIA 深度学习基础 —— 理论与实践入门（2024.5）；
 NVIDIA Showcase 2024 英伟达深度学习培训中心实战培训：构建基于扩散模型的生成式 AI 应用
-——西交利物浦大学 助理教授 李圣辰博士授课（2024.10.19 苏州 短期研学)
+西交利物浦大学 助理教授 李圣辰博士授课（2024.10.19 苏州 短期研学)
